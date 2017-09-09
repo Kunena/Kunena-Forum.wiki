@@ -22,24 +22,24 @@ _Note: this process can only be used by someone with access to the server_
 1. git pull origin xxxx:xxxx
 
 ### III. Set up apache redirection
-cd /etc/apache2/sites-available
-cp dev.vocaleyes.org.conf xxxx.vocaleyes.org.conf
-nano xxxx.vocaleyes.org.conf
-Replace every occurrence of dev with xxxx
-Ctrl + w
-Ctrl + r
-Type dev > Enter
-Type xxxx > Enter
-a
-Ctrl + x
-Y > Enter
-cd ../sites-enabled
-ln -s /etc/apache2/sites-available/xxxx.vocaleyes.org.conf /etc/apache2/sites-enabled/xxxx.vocaleyes.org.conf
-service apache2 restart
+1. cd /etc/apache2/sites-available
+1. cp dev.vocaleyes.org.conf xxxx.vocaleyes.org.conf
+1. nano xxxx.vocaleyes.org.conf
+1. Replace every occurrence of dev with xxxx
+1. Ctrl + w
+1. Ctrl + r
+1. Type dev > Enter
+1. Type xxxx > Enter
+1. a
+1. Ctrl + x
+1. Y > Enter
+1. cd ../sites-enabled
+1. ln -s /etc/apache2/sites-available/xxxx.vocaleyes.org.conf /etc/apache2/sites-enabled/xxxx.vocaleyes.org.conf
+1. service apache2 restart
 
-IV. Edit crontab
-nano /export/users/developer/update-script.sh
-Add the following lines at the logical place
+### IV. Edit crontab
+1. nano /export/users/developer/update-script.sh
+1. Add the following lines at the logical place
 
 cd /var/www/Sites/xxxx.vocaleyes.org/
 git fetch -a && \
