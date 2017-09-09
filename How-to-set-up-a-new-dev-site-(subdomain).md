@@ -16,6 +16,7 @@ _Note: this process can only be used by someone with access to the server_
 1. chmod 777 assets
 1. cd ..
 1. chown -R developer:developer xxxx.vocaleyes.org
+1. su - developer
 1. cp dev.vocaleyes.org/.git/config xxxx.vocaleyes.org/.git/config
 1. cd xxxx.vocaleyes.org
 1. git checkout -b xxxx
