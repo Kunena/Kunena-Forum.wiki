@@ -7,3 +7,5 @@ Very simple: You don't need to ask if you can help, you don't need to apply to j
 Make sure you work in the proper branch.
 
 So fork away and surprise us with great new features, enhancements, and bug fixes!
+
+NOTE: When adding new translation strings only do the en-GB language files, others are maintained through Transifex.
