@@ -34,3 +34,5 @@ mv /tmp/libslinspect.so /sigma/lib
 2018-08-10 21:35:19.851044: <debug> PREBUILD: Incoming chunk times: 4893.62 - 4896.03
 2018-08-10 21:35:19.851803: <debug> PREBUILD: samples 244800032
 ```
+
+8.  Another good test would be to activate a test build via the web interface and observe activation messages scroll by in the spew.  Deactivate it afterward because leaving an active test build might confuse our customer.
