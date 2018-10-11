@@ -1,1 +1,1 @@
-Copyright © 2008 - 2017 Kunena, License: GNU GPL hello world ajay oye
+Copyright © 2008 - 2017 Kunena, License: GNU GPL hello world ajay
