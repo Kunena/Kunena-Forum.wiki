@@ -30,7 +30,7 @@ Which will show :
 
 Add a new remote for your branch : 
 
-<pre>$ git remote add [name_of_your_remote] <url></pre>
+<pre>$ git remote add [name_of_your_remote] [name_of_your_new_branch]</pre>
 
 Push changes from your commit into your branch :
 
