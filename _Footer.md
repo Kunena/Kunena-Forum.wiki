@@ -1,1 +1,1 @@
-Copyright © 2008 - 2018 Kunena, License: GNU GP
+Copyright © 2008 - 2018 Kunena, License: GNU GPL
