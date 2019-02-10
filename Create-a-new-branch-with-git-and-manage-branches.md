@@ -17,7 +17,7 @@ When you want to commit something in your branch, be sure to be in your branch. 
 
 You can see all branches created by using : 
 
-<pre>$ git branch</pre>
+<pre>$ git branch -a</pre>
 
 Which will show :
 
