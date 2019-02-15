@@ -4,6 +4,8 @@ When you do a pull request on a branch, you can continue to work on another bran
 
 Before creating a new branch, pull the changes from upstream. Your master needs to be up to date.
 
+<pre>$ git pull</pre>
+
 Create the branch on your local machine and switch in this branch : 
 
 <pre>$ git checkout -b [name_of_your_new_branch]</pre>
