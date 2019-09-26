@@ -1,4 +1,4 @@
-## In your github fork, you need to keep your master branch clean, by clean I mean without any changes, like that you can create at any time a branch from your master. Each time that you want to commit a bug or a feature, you need to create a branch for it, which will be a copy of your master branch.
+## In your Github fork, you need to keep your master branch clean, by clean I mean without any changes, like that you can create at any time a branch from your master. Each time that you want to commit a bug or a feature, you need to create a branch for it, which will be a copy of your master branch.
 
 When you do a pull request on a branch, you can continue to work on another branch and make another pull request on this other branch.
 
@@ -15,9 +15,9 @@ Push the branch on github :
 
 <pre>$ git push origin [name_of_your_new_branch]</pre>
 
-When you want to commit something in your branch, be sure to be in your branch. Add -u parameter to set upstream.
+When you want to commit something in your branch, be sure to be in your branch. Add -u parameter to set-upstream.
 
-You can see all branches created by using : 
+You can see all the branches created by using : 
 
 <pre>$ git branch -a</pre>
 
@@ -40,7 +40,7 @@ Update your branch when the original branch from official repository has been up
 ```sh
 $ git fetch [name_of_your_remote]
 ```
-Then you need to apply to merge changes, if your branch is derivated from develop you need to do : 
+Then you need to apply to merge changes if your branch is derivated from develop you need to do : 
 
 <pre>$ git merge [name_of_your_remote]/develop</pre>
 
@@ -56,9 +56,9 @@ Delete the branch on github :
 
 <pre>$ git push origin :[name_of_your_new_branch]</pre>
 
-The only difference is the : to say delete, you can do it too by using github interface to remove branch : https://help.github.com/articles/deleting-unused-branches.
+The only difference is the: to say delete, you can do it too by using GitHub interface to remove branch: https://help.github.com/articles/deleting-unused-branches.
 
-If you want to change default branch, it's so easy with github, in your fork go into Admin and in the drop-down list default branch choose what you want.
+If you want to change default branch, it's so easy with GitHub, in your fork go into Admin and in the drop-down list default branch choose what you want.
 
 If you want create a new branch:
 ```sh
