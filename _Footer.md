@@ -1,3 +1,1 @@
-footer 
-
-Can I edit this?
+Kunena Forum
